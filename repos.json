@@ -1,0 +1,8 @@
+{
+  "_meta": "Карта: значение поля Repository карточки (owner/repo) -> локальный клон + базовая ветка. Раннер берёт REPO/REPO_DIR/BASE отсюда, не из хардкода. Новый продукт на доску: (1) клонируй репо, (2) добавь сюда строку dir+base, (3) Issues заводи в этом репо — нативное поле Repository их разведёт. Issue-репо == work-репо.",
+  "default": "regiweb/aapl-engine",
+  "repos": {
+    "regiweb/aapl-engine": { "dir": "E:/Claude work/aapl-engine", "base": "main" },
+    "regiweb/saas-template": { "dir": "E:/Claude work/ez-launch", "base": "main" }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "active": "true = роль в активной команде проекта (раннер может назначать / звать в ревью). false = в резерве, файл агента лежит готовый, но раннер её не берёт. Включение: поставить active:true.",
+    "auto": "true = исполняющая роль (раннер зовёт Claude Code). false = совещательная (ревью/гейт/эскалация, код не пишет).",
+    "ghost": "true = только предлагает (predict), в общем потоке раннером НЕ исполняется.",
+    "default": "true = дефолт-исполнитель (AAPL-014): когда поле Role пусто/не сопоставлено, раннер берёт эту роль вместо пропуска. Ровно один в команде."
+  },
+  "roles": {
+    "@OlegGhost":  { "agent": "adt-oleg-ghost", "auto": true,  "ghost": true, "active": true },
+
+    "@CPO":        { "agent": "adt-cpo",        "auto": false, "active": true },
+    "@CTO":        { "agent": "adt-cto",        "auto": false, "active": true },
+    "@CISO":       { "agent": "adt-ciso",       "auto": false, "active": true,  "gate": ["secrets","access","deploy"] },
+    "@CDO":        { "agent": "adt-cdo",        "auto": false, "active": true },
+    "@CFO":        { "agent": "adt-cfo",        "auto": false, "active": false },
+
+    "@PM":         { "agent": "adt-pm",         "auto": true,  "active": true },
+    "@SeniorDev":  { "agent": "adt-seniordev",  "auto": true,  "active": true },
+    "@ClaudeChat": { "agent": "adt-claudechat", "auto": true,  "active": true,  "default": true },
+
+    "@MiddleDev":  { "agent": "adt-middledev",  "auto": true,  "active": false },
+    "@Jun1":       { "agent": "adt-jun",        "auto": true,  "active": false },
+    "@Jun2":       { "agent": "adt-jun",        "auto": true,  "active": false },
+    "@DevOps":     { "agent": "adt-devops",     "auto": true,  "active": false, "gate": ["deploy","prod"] },
+    "@SecEng":     { "agent": "adt-seceng",     "auto": true,  "active": false },
+    "@TechWriter": { "agent": "adt-techwriter", "auto": true,  "active": false },
+    "@AL":         { "agent": "adt-al",         "auto": true,  "active": false },
+    "@Market":     { "agent": "adt-market",     "auto": false, "active": false },
+    "@UXResearch": { "agent": "adt-uxresearch", "auto": false, "active": false },
+    "@SL":         { "agent": "adt-sl",         "auto": false, "active": false },
+    "@L1":         { "agent": "adt-l1",         "auto": true,  "active": false },
+    "@L2":         { "agent": "adt-l2",         "auto": true,  "active": false },
+    "@L3":         { "agent": "adt-l3",         "auto": true,  "active": false }
+  }
+}

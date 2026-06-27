@@ -1,0 +1,12 @@
+{
+  "_meta": "Список проектов для PULSE-агрегатора. Добавление продукта = строка тут. owner/number — из gh-project. repo — где Issues. kind: internal|commercial|client.",
+  "projects": [
+    {
+      "name": "AAPL (полигон)",
+      "owner": "regiweb",
+      "projectNumber": 2,
+      "repo": "regiweb/aapl-engine",
+      "kind": "internal"
+    }
+  ]
+}

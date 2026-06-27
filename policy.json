@@ -1,0 +1,6 @@
+{
+  "irreversible": {
+    "roles": ["@DevOps", "@CISO"],
+    "keywords": ["deploy","prod","production","secret","credential","migration","drop","delete","rotate key","доступ","удал"]
+  }
+}
